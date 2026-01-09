@@ -1,0 +1,1 @@
+alert('You are using an external JS file');

@@ -1,0 +1,30 @@
+html, body {
+    margin: 0;
+    margin-left: 30px;
+    margin-right: 30px;
+    padding: 0;
+    width: 95%;
+    height: 100%;
+    font-family: cursive;
+    overflow: visible; /* Prevents scrollbars from appearing */
+}
+
+#matrix-canvas {
+    position: fixed; /* Fixes the canvas to the viewport */
+    top: 0;
+    left: 0;
+    z-index: -1; /* Pushes the canvas behind all other content */
+    display: block;
+    background: black; /* Solid black background for the effect */
+    width: 100%;
+    margin: 0;
+}
+
+.content {
+    position: relative; /* Stacks the content above the canvas */
+    z-index: 1; /* Ensures content is visible on top of the canvas */
+    color: #00FF00; /* Neon green text for a "Matrix" feel */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 20px;
+    text-align: center;
+}
